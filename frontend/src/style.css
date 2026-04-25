@@ -1,0 +1,26 @@
+:root {
+  --bg: #f2f6fb;
+  --panel: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --accent: #0f766e;
+  --line: #dbe3f0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 12% -10%, #dbeafe 0%, rgba(219, 234, 254, 0) 45%),
+    radial-gradient(circle at 88% 0%, #ccfbf1 0%, rgba(204, 251, 241, 0) 42%),
+    var(--bg);
+}
+
+.page {
+  min-height: 100vh;
+}

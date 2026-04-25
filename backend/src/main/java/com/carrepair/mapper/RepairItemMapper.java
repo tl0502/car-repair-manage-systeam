@@ -1,0 +1,9 @@
+package com.carrepair.mapper;
+
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.carrepair.entity.RepairItem;
+import org.apache.ibatis.annotations.Mapper;
+
+@Mapper
+public interface RepairItemMapper extends BaseMapper<RepairItem> {
+}
